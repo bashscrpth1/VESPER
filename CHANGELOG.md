@@ -1,5 +1,15 @@
 # VESPER sürüm notları
 
+## [0.2.0-preview.3 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.3)
+
+Windows x64 için özel test sürümü. VESPER açıksa kapat, kurulum dosyasını çalıştır ve Başlat menüsünden VESPER’i aç. Microsoft Edge WebView2 Runtime gerekir. Yükleyici dijital olarak imzalanmadı.
+
+- Oyun → Harita hafızası bölümünde keşfettiğin haritayı Win+Shift+S ile kes, Ctrl+V ile yapıştır ve kaydet. Otomatik gösterim, günlük takibi ve katman açıkken aynı bölgeye dönünce Özet bölümünde eski görüntü açılır. Yeni harita düzeni farklı olabilir.
+- Karakter aktarımında güvendiğin PoB2 kodunu veya XML dosyasını seçerek dizilimin hasarını yerel motorla hesaplayabilirsin.
+- Eşya karşılaştırması, Waystone uyarıları ve koşu kronometresi güncellendi.
+
+Oyun içi doğrulama bekliyor. SHA-256 `26d43217035d7dcdb18de72d328095fea6a5ab4dbb230feef894f0bd06c3611f`
+
 ## [0.2.0-preview.2 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.2)
 
 31 Aralık 2026

@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.2). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.2-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.3). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.3-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -58,3 +58,9 @@ Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Na
 **Kişisel yedeğin tüm profillerini ve notlarını içerir, şifrelenmez.** Arkadaşına yalnız paylaşmak istediğin dizilimi, ekipmanı veya filtreyi gönder. Bir yedeği geri yüklemek mevcut kayıtların tamamını değiştirebilir. Onaylamadan önce önizlemeyi kontrol et.
 
 [Sürüm notları](CHANGELOG.md) · [Ana sayfa](README.md)
+
+## Harita hafızası ve PoB2
+
+- Oyun → Harita hafızası bölümünde keşfettiğin haritayı Win+Shift+S ile kes, Ctrl+V ile yapıştır ve kaydet. Otomatik gösterim, günlük takibi ve katman açıkken aynı bölgeye dönünce Özet bölümünde eski görüntü açılır. Yeni harita düzeni farklı olabilir.
+- Karakter aktarımında güvendiğin PoB2 kodunu veya XML dosyasını seçerek dizilimin hasarını yerel motorla hesaplayabilirsin.
+- Eşya karşılaştırması, Waystone uyarıları ve koşu kronometresi güncellendi.
