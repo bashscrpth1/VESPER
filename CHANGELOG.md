@@ -1,5 +1,15 @@
 # VESPER sürüm notları
 
+## [VESPER v1.0.1 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.1)
+
+**[Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.0.1/VESPER-v1.0.1-Windows-x64.exe)**
+
+Aynı bölgede uzun süre kaldığında, algılamayı başlatmak için bölge değiştirmen gerekebiliyordu. VESPER artık başlangıçta son bölgeyi bulmak için oyun günlüğünün son 4 MiB bölümünü tarıyor. Karakter geçmişi ve canlı takip sınırı değişmedi. Son oturumda geçerli bir kayıt bulunamazsa yeni bir bölge geçişi hâlâ gerekebilir.
+
+v1.0 kullanıyorsan **Güncelle** düğmesini kullan. İki kurucu aynı içeriğe sahiptir. Kurucu dijital olarak imzalanmadı.
+
+SHA-256 `550717A7336F5CC374B41A971CD944E84B879D39D06B28AC4B2F874AAB58A948`
+
 ## [VESPER v1.0 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.0)
 
 **[Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.0.0/VESPER-v1.0-Windows-x64.exe)**

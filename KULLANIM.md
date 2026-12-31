@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.0). **Assets** bölümünden `VESPER-v1.0-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.1). **Assets** bölümünden `VESPER-v1.0.1-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
