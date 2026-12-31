@@ -1,5 +1,20 @@
 # VESPER sürüm notları
 
+## [VESPER v1.1 · Envanter ve Ekonomi](https://github.com/bashscrpth1/VESPER/releases/tag/v1.1.0)
+
+**[VESPER v1.1 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.1.0/VESPER-v1.1-Windows-x64.exe)**
+
+- Envanterde filtrele ve **Eşleşenleri seç** ile tüm sayfaları seç. Ctrl+A, Shift ile aralık ve fareyle çerçeve de kullanılabilir. Seçtiklerini taşı, kilitle, sabitle veya favoriye ekle.
+- İstiflerde + ve − ile birer, Shift ile onar değiştir. Sayıya çift tıklayarak toplamı düzenle. Birden fazla sekmedeki toplamı değiştirmek için önce sekme seç.
+- **Ctrl+C ile say** ekranında ekleme, çıkarma veya bir sekmeyi yeniden sayma işlemini önizle. Yeniden sayımda eksik bırakılan kayıtlar kaldırılabilir. Onaydan önce farkları kontrol et. Son envanter işlemi oturum içinde geri alınabilir.
+- **Bugün, karşılaştırma ve farm** bölümünde iki kaydı karşılaştır. Farmı başlat, depo hareketlerini kaydet ve bitir. Giriş, çıkış ve saatlik net tahmin yalnızca VESPER’a kaydettiğin hareketlere dayanır. Fiyatı bilinmeyenler değer hesabına katılmaz.
+- Son 60 geçmiş kaydı, son farm oturumu, kilitler ve sabitlemeler bu cihazda tutulur. VESPER oyundaki depoyu otomatik taramaz.
+
+İki indirme adı aynı imzasız kurucuyu içerir.
+
+SHA-256 `405E6846E13C0076AD6E04ED369A0F722EB688C4490BB1C1868C0E8E88957D4A`
+
+
 ## [VESPER v1.0.2 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.2)
 
 **[VESPER v1.0.2 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.0.2/VESPER-v1.0.2-Windows-x64.exe)**

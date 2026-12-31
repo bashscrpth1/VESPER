@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.2). **Assets** bölümünden `VESPER-v1.0.2-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.1.0). **Assets** bölümünden `VESPER-v1.1-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -76,3 +76,11 @@ Envanterde tek kayıt, seçili kayıtlar, filtre sonuçları veya bir sekmenin t
 Preview 7’den itibaren **Güncelle** düğmesi GitHub’daki Windows sürümlerini ön sürümler dahil kontrol eder. GitHub hesabı veya GitHub CLI gerekmez. Açık taslaklarını kaydet ya da iptal et. Yeni sürüm varsa kurulu ve yeni sürümü inceleyip **İndir ve kurulumu başlat** seçeneğini onayla. Uygulama dosya boyutunu ve SHA-256 değerini doğrular, kurulum sihirbazını açıp kapanır. Son adımda VESPER’ı yeniden açabilirsin.
 
 Windows x64 kurucusu dijital olarak imzalanmadı.
+
+## Envanter ve ekonomi
+
+- Envanterde filtrele ve **Eşleşenleri seç** ile tüm sayfaları seç. Ctrl+A, Shift ile aralık ve fareyle çerçeve de kullanılabilir. Seçtiklerini taşı, kilitle, sabitle veya favoriye ekle.
+- İstiflerde + ve − ile birer, Shift ile onar değiştir. Sayıya çift tıklayarak toplamı düzenle. Birden fazla sekmedeki toplamı değiştirmek için önce sekme seç.
+- **Ctrl+C ile say** ekranında ekleme, çıkarma veya bir sekmeyi yeniden sayma işlemini önizle. Yeniden sayımda eksik bırakılan kayıtlar kaldırılabilir. Onaydan önce farkları kontrol et. Son envanter işlemi oturum içinde geri alınabilir.
+- **Bugün, karşılaştırma ve farm** bölümünde iki kaydı karşılaştır. Farmı başlat, depo hareketlerini kaydet ve bitir. Giriş, çıkış ve saatlik net tahmin yalnızca VESPER’a kaydettiğin hareketlere dayanır. Fiyatı bilinmeyenler değer hesabına katılmaz.
+- Son 60 geçmiş kaydı, son farm oturumu, kilitler ve sabitlemeler bu cihazda tutulur. VESPER oyundaki depoyu otomatik taramaz.
