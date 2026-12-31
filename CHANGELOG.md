@@ -1,5 +1,17 @@
 # VESPER sürüm notları
 
+## [VESPER v1.0 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.0)
+
+**[Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.0.0/VESPER-v1.0-Windows-x64.exe)**
+
+Önizleme 7 kullanıyorsan uygulamadaki **Güncelle** düğmesiyle geçebilirsin. Windows x64 için iki dosya aynı kurucuyu içerir. Elle indirmek için yalnızca `VESPER-v1.0-Windows-x64.exe` dosyasını seç.
+
+Bu sürümde karakter aktarımı, pasif rota simülasyonu, envanter sayımı ve çok parçalı harita kaydı bulunur. Dar panellerde adetler daha okunaklıdır. Hasar tahminlerinde eksik girdileri kontrol et.
+
+Kurucu dijital olarak imzalanmadı. SHA-256 `9A177C9B9D9108343F3ECA4E3759712F11A85AEC0024204FC55FC31208EAC547`
+
+Kurulu Önizleme 7 üzerinden yükseltme ve yeniden açılma henüz canlı ortamda sınanmadı.
+
 ## [0.2.0-preview.7 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.7)
 
 **Preview 6 ve daha eski sürümlerden geçiş** için VESPER’ı kapatıp bu sayfadaki EXE’yi bir kez elle kur. Önceki sürümlerdeki Güncelle düğmesi GitHub’a bağlanmaz.
