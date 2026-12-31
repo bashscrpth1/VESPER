@@ -1,5 +1,16 @@
 # VESPER sürüm notları
 
+## [0.2.0-preview.2 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.2)
+
+31 Aralık 2026
+
+- **Başlangıçtan Atlas’a yol haritası** ilk beceri, ekipman ve kampanya ödüllerinden Atlas planına geçişi gösteriyor.
+- **Ekipman durumu** ekranında özellikleri yuva bazında süzebilir, karşılanmayan gereksinimleri ve varsa piyasa tahminlerini görebilirsin.
+- **Eşya karşılaştırması** yeterli veri olduğunda aday eşyanın direnç açığını ne kadar kapattığını gösteriyor.
+- **Waystone uyarıları** element hasarı ve direnç cezalarını değerlendirirken karakterinin en büyük ilgili direnç açığını öne çıkarıyor.
+
+[Kurulum ve kullanım rehberi](KULLANIM.md)
+
 ## [0.2.0-preview.1 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.1)
 
 31 Aralık 2026

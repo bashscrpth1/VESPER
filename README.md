@@ -2,13 +2,18 @@
 
 Karakterini içe aktar, ekipman değişikliklerini karşılaştır ve oyun üstü panelden hasar tahminlerini takip et. VESPER Türkçe ve İngilizce çalışır. Karakterlerin ve notların kendi bilgisayarında kalır.
 
-**[Windows x64 yükleyicisini indir](https://github.com/bashscrpth1/VESPER/releases/download/v0.2.0-preview.1/VESPER-Setup-0.2.0-preview.1-x64.exe)** · [Kullanım rehberi](KULLANIM.md) · [Sürüm notları](CHANGELOG.md)
+**[Windows x64 yükleyicisini indir](https://github.com/bashscrpth1/VESPER/releases/download/v0.2.0-preview.2/VESPER-Setup-0.2.0-preview.2-x64.exe)** · [Kullanım rehberi](KULLANIM.md) · [Sürüm notları](CHANGELOG.md)
 
 ## İlk kurulum
 
-1. Windows x64 için **0.2.0 ön sürümünü** indir. Bu sürüm dijital olarak imzalanmadı. Dosyanın SHA-256 değerini [sürüm sayfasında](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.1) bulabilirsin.
+1. Windows x64 için **0.2.0-preview.2** sürümünü indir. Bu ön sürüm dijital olarak imzalanmadı. Dosyanın SHA-256 değerini [sürüm sayfasında](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.2) bulabilirsin.
 2. VESPER açıksa kapat. Kurulum dosyasını çalıştır ve Türkçe adımları izle. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 3. Başlat menüsünden **VESPER**’i aç. İlk karakterini oluştur veya **Karakter aktar** ile bir build dosyası seç.
+
+## Nereden başlamalı?
+
+- **Yeni karakterle** Oyun → Sıradaki 3 adım bölümündeki **Başlangıçtan Atlas’a yol haritası** üzerinden ilk becerini, ekipmanını ve sıradaki kampanya ödülünü takip et.
+- **Atlas’a ulaştıysan** Karşılaştır → **Ekipman durumu** bölümünden hangi parçanın hangi direnci sağladığını gör. Yeni bir eşyayı kopyalayarak direnç açığını ne kadar kapatacağını, bir Waystone kopyalayarak karakterine göre öncelikli riskleri incele.
 
 ## Karakterini güncelle
 

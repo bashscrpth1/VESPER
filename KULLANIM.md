@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.1). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.1-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.2). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.2-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -11,6 +11,10 @@
 İlk açılışta karakter listesi boştur. Kendi karakterini oluşturabilir veya **Karakter aktar** ile başlayabilirsin. VESPER oyun hesabına bağlanmaz. Yaptığın değişiklikler yalnızca uygulamadaki profile kaydedilir.
 
 Elinde bir `.build` dosyası, Path of Building 2 XML dosyası veya ham paylaşım kodu varsa içeriği önizle. Mevcut bir profili güncelliyorsan önce karakter adını kontrol et. Yalnızca aktarmak istediğin değişiklikleri seçip onayla.
+
+## İlk beceriden Atlas’a
+
+**Oyun → Sıradaki 3 adım → Başlangıçtan Atlas’a yol haritası** bölümünü aç. Seviyeni kaydet, sık kullandığın beceriyi ekle ve ekipmanını aktar. **Ödül bölgesini aç** ile sıradaki kampanya hedefine git. Ödülleri oyunda aldıkça işaretle. Atlas’a ulaştığında **Atlas planını aç** ile haritalarını planla.
 
 ## Oyun ekranlarından bilgi aktarma
 
@@ -32,6 +36,14 @@ Elle girdiğin toplamlar ekipman bonuslarını zaten içeriyorsa bonusları yeni
 3. **Hasar → Referansı sabitle** ile mevcut tahmini sakla. Ekipman değişikliğinden sonra aynı beceri ve koşullar seçiliyken sayısal ve yüzdesel farkı kontrol et. Yeni bir karşılaştırmaya başlamadan önce referansı kaldır.
 
 Panelin konumunu ve yazı boyutunu **Oyun paneli görünümü** bölümünden ayarlayıp **Kaydet ve uygula** ile etkinleştirebilirsin.
+
+## Ekipman ve Waystone kontrolü
+
+1. **Karşılaştır → Ekipman durumu** bölümünde **Eşyaları süz** listesinden bir özellik seç. Örneğin ateş direnci seçildiğinde yalnızca bu özelliğin okunduğu parçalar görünür. **Kontrol gerekenler** seçeneği ile eksik gereksinimleri ve tam okunamayan eşyaları incele.
+2. Oyun paneli açıkken aday eşyanın üzerinde `Ctrl+C` kullan. Direnç açığın 14 puandan 6 puana iniyorsa kartta açığın yaklaşık %57’sinin kapandığını görebilirsin. Bu oran tek bir direnç hedefi içindir. Eski veya eksik verilerle oran hesaplanmaz.
+3. Haritayı açmadan önce Waystone’u kopyala. VESPER tanıdığı element hasarı ve direnç cezalarını kayıtlı savunma değerlerinle karşılaştırır. İlgili dirençlerden en büyük açığı önce gösterir. Uyarı çıkmasa bile taşın tüm özelliklerini oyunda kontrol et.
+
+Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Nadir eşyalara otomatik satış fiyatı verilmez.
 
 ## Envanter ve oturum
 
