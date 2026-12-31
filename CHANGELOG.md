@@ -1,6 +1,12 @@
 # VESPER sürüm notları
 
-## [0.2.0-preview.5 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.5)
+## [0.2.0-preview.6 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.6)
+
+Windows kurucusu yerel kullanıcı klasörü yollarından arındırılmış derlemeyi içerir. Önizleme 5 özellikleri korunur. Kurulu uygulamayı kapatıp yeni kurucuyu çalıştır. Uygulamadaki Güncelle düğmesi yalnızca önceden hazırlanmış yerel paketleri denetler.
+
+Windows x64 kurucusu dijital olarak imzalanmadı.
+
+## 0.2.0-preview.5 · Windows x64
 
 Envanterde tek kayıt, seçili kayıtlar, filtre sonuçları veya bir sekmenin tamamı silinebilir. VESPER silmeden önce kayıt ve adet özetini gösterir. Esc işlemi iptal eder. Oyundaki eşyalar etkilenmez.
 
@@ -13,11 +19,11 @@ Windows x64 kurucusu dijital olarak imzalanmadı.
 
 SHA-256 `FE4F2BEB092EA040059ACA2FF582084103A9607577D149DB24C0A678D5AE5EBE`
 
-## [0.2.0-preview.4 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.4)
+## 0.2.0-preview.4 · Windows x64
 
 VESPER uygulaması ve Windows yükleyicisi artık yeni logoyu 10 farklı boyutta içeriyor.
 
-## [0.2.0-preview.3 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.3)
+## 0.2.0-preview.3 · Windows x64
 
 Windows x64 için özel test sürümü. VESPER açıksa kapat, kurulum dosyasını çalıştır ve Başlat menüsünden VESPER’i aç. Microsoft Edge WebView2 Runtime gerekir. Yükleyici dijital olarak imzalanmadı.
 
@@ -27,7 +33,7 @@ Windows x64 için özel test sürümü. VESPER açıksa kapat, kurulum dosyasın
 
 Oyun içi doğrulama bekliyor. SHA-256 `26d43217035d7dcdb18de72d328095fea6a5ab4dbb230feef894f0bd06c3611f`
 
-## [0.2.0-preview.2 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.2)
+## 0.2.0-preview.2 · Windows x64
 
 31 Aralık 2026
 
@@ -38,7 +44,7 @@ Oyun içi doğrulama bekliyor. SHA-256 `26d43217035d7dcdb18de72d328095fea6a5ab4d
 
 [Kurulum ve kullanım rehberi](KULLANIM.md)
 
-## [0.2.0-preview.1 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.1)
+## 0.2.0-preview.1 · Windows x64
 
 31 Aralık 2026
 
