@@ -1,5 +1,9 @@
 # VESPER sürüm notları
 
+## [0.2.0-preview.4 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.4)
+
+VESPER uygulaması ve Windows yükleyicisi artık yeni logoyu 10 farklı boyutta içeriyor.
+
 ## [0.2.0-preview.3 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.3)
 
 Windows x64 için özel test sürümü. VESPER açıksa kapat, kurulum dosyasını çalıştır ve Başlat menüsünden VESPER’i aç. Microsoft Edge WebView2 Runtime gerekir. Yükleyici dijital olarak imzalanmadı.
