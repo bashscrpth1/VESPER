@@ -1,0 +1,26 @@
+# VESPER sürüm notları
+
+## [0.2.0-preview.1 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.1)
+
+31 Aralık 2026
+
+### Yenilikler
+
+- Türkçe kurulum sihirbazı, masaüstü ve Başlat menüsü kısayolları eklendi.
+- Karakter Aktarım Merkezi, becerileri, karakter değerlerini, pasif ağacını ve ekipmanı tek ekranda topluyor.
+- Karakter ekranından altı görsele kadar metin okuyup tek taslakta inceleyebilirsin. Çelişen değerler otomatik olarak seçilmiyor.
+- Benzer destek simgeleri arasında elle seçim yapabilir, geçmişte destek yuvası ve silah seti değişikliklerini görebilirsin.
+- Oyun üstü panelde **Mini**, **Özet**, **Ekipman** ve **Hasar** görünümleri var. Bir hasar tahminini sabitleyip sonraki değerle karşılaştırabilirsin.
+- Envanterde yığın sayımı, tekrar uyarıları, sekme filtreleri, piyasa toplamı ve TXT/CSV çıktıları bulunuyor.
+- Oyun günlüğü takibi açıkken son beş bölge ziyaretinin süresini görebilirsin.
+
+### Düzeltmeler
+
+- Bekleme süresi yenilenemeyen becerilerde sürdürülebilir hasar tahmini artık boş bırakılıyor.
+- Contagion ve Flame Wall için bazı azaltmalarda negatif hasar gösterilmesi düzeltildi.
+
+### Ön sürümde dikkat edilecekler
+
+Yükleyici imzasızdır. Oyun penceresinin odağı ve paneldeki fare tıklamalarının oyuna geçişi gerçek oyun oturumunda henüz doğrulanmadı. Görselden okunan alanları kaydetmeden önce incele. Hasar tahminleri seçilen beceri, koşullar ve desteklenen mekaniklere bağlıdır.
+
+[Kurulum ve kullanım rehberi](KULLANIM.md)
