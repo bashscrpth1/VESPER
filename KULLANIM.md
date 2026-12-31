@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.4). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.4-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.5). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.5-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -64,3 +64,7 @@ Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Na
 - Oyun → Harita hafızası bölümünde keşfettiğin haritayı Win+Shift+S ile kes, Ctrl+V ile yapıştır ve kaydet. Otomatik gösterim, günlük takibi ve katman açıkken aynı bölgeye dönünce Özet bölümünde eski görüntü açılır. Yeni harita düzeni farklı olabilir.
 - Karakter aktarımında güvendiğin PoB2 kodunu veya XML dosyasını seçerek dizilimin hasarını yerel motorla hesaplayabilirsin.
 - Eşya karşılaştırması, Waystone uyarıları ve koşu kronometresi güncellendi.
+
+## Envanteri temizleme
+
+Envanterde tek kayıt, seçili kayıtlar, filtre sonuçları veya bir sekmenin tamamı silinebilir. VESPER silmeden önce kayıt ve adet özetini gösterir. Esc işlemi iptal eder. Oyundaki eşyalar etkilenmez. Tek kayıt için kartın ayrıntısından **Kaydı sil** seçeneğini kullan. **Tüm eşleşmeleri sil** filtreye uyan bütün sayfaları kapsar. **Sekmeyi temizle** için aramayı ve kategori filtresini kaldırıp tek sekme seç.

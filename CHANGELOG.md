@@ -1,5 +1,18 @@
 # VESPER sürüm notları
 
+## [0.2.0-preview.5 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.5)
+
+Envanterde tek kayıt, seçili kayıtlar, filtre sonuçları veya bir sekmenin tamamı silinebilir. VESPER silmeden önce kayıt ve adet özetini gösterir. Esc işlemi iptal eder. Oyundaki eşyalar etkilenmez.
+
+- Steam günlüğünden karakter önizlemesi ve aktif lig önerileri eklendi.
+- Beceri görseli okuma, Türkçe eşya özellikleri, taş görselleri ve Asil Küre fiyat eşleştirmesi iyileştirildi.
+- Pasif ağaçta rota deneme ve geri alma, haritada beş kesite kadar birleştirme ve katmanda tıklamaları oyuna geçirme eklendi.
+- Bonestorm Atış tahmini ve kanal bırakma hasarı ayrı gösterilir. Canlı oyunla birebir uyum doğrulanmadı.
+
+Windows x64 kurucusu dijital olarak imzalanmadı.
+
+SHA-256 `FE4F2BEB092EA040059ACA2FF582084103A9607577D149DB24C0A678D5AE5EBE`
+
 ## [0.2.0-preview.4 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.4)
 
 VESPER uygulaması ve Windows yükleyicisi artık yeni logoyu 10 farklı boyutta içeriyor.
