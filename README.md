@@ -1,57 +1,47 @@
-# VESPER · Path of Exile 2 yardımcısı
+<p align="center"><img src="docs/images/vesper.png" width="84" height="84" alt="VESPER"></p>
+<h1 align="center">VESPER</h1>
+<p align="center">Path of Exile 2 için Türkçe ve İngilizce Windows yardımcısı</p>
 
-Karakterini içe aktar, ekipman değişikliklerini karşılaştır ve oyun üstü panelden hasar tahminlerini takip et. VESPER Türkçe ve İngilizce çalışır. Karakterlerin ve notların kendi bilgisayarında kalır.
+**[Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v0.2.0-preview.7/VESPER-Setup-0.2.0-preview.7-x64.exe)** · [Sürüm notları](CHANGELOG.md) · [Kullanım rehberi](KULLANIM.md) · [Tüm sürümler](https://github.com/bashscrpth1/VESPER/releases)
 
-**[Windows x64 yükleyicisini indir](https://github.com/bashscrpth1/VESPER/releases/download/v0.2.0-preview.7/VESPER-Setup-0.2.0-preview.7-x64.exe)** · [Kullanım rehberi](KULLANIM.md) · [Sürüm notları](CHANGELOG.md)
+Bir eşyayı takmadan önce karakterinde neyi değiştireceğini gör. Pasif puanlarını harcamadan farklı yolları dene. Daha önce keşfettiğin bölgeye döndüğünde kendi harita kaydını oyun üstü panelde aç.
 
 ## İlk kurulum
 
-1. Windows x64 için **0.2.0-preview.7** sürümünü indir. Bu ön sürüm dijital olarak imzalanmadı. Dosyanın SHA-256 değerini [sürüm sayfasında](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.7) bulabilirsin.
-2. VESPER açıksa kapat. Kurulum dosyasını çalıştır ve Türkçe adımları izle. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
-3. Başlat menüsünden **VESPER**’i aç. İlk karakterini oluştur veya **Karakter aktar** ile bir build dosyası seç.
+1. [Windows kurucusunu indir](https://github.com/bashscrpth1/VESPER/releases/download/v0.2.0-preview.7/VESPER-Setup-0.2.0-preview.7-x64.exe). Kurucu dijital olarak imzalanmadı. Windows uyarı gösterebilir. Dosyanın SHA-256 değerini [sürüm sayfasından](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.7) kontrol edebilirsin.
+2. VESPER açıksa kapat ve kurulum adımlarını izle. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
+3. **Yeni karakter** ile profil oluştur veya **Karakter aktar** üzerinden bir dizilim seç. Profilin bu bilgisayarda saklanır.
 
-## Güncelleme
+**Güncelleme** · Üst çubuktaki **Güncelle** düğmesi GitHub’daki sürümleri kontrol eder. Yeni bir sürüm varsa indirip kurmadan önce onayını ister. GitHub hesabı gerekmez. Eski sürümün yalnızca yerel paket arıyorsa yukarıdaki kurucuyu bir kez elle çalıştır.
 
-**Preview 6 ve daha eski sürümlerden geçiş** için VESPER’ı kapatıp bu sayfadaki EXE’yi bir kez elle kur. Önceki sürümlerdeki Güncelle düğmesi GitHub’a bağlanmaz.
+## Oynarken
 
-Preview 7’den itibaren **Güncelle** düğmesi GitHub’daki Windows sürümlerini ön sürümler dahil kontrol eder. GitHub hesabı veya GitHub CLI gerekmez. Açık taslaklarını kaydet ya da iptal et. Yeni sürüm varsa kurulu ve yeni sürümü inceleyip **İndir ve kurulumu başlat** seçeneğini onayla. Uygulama dosya boyutunu ve SHA-256 değerini doğrular, kurulum sihirbazını açıp kapanır. Son adımda VESPER’ı yeniden açabilirsin.
-
-## Nereden başlamalı?
-
-- **Yeni karakterle** Oyun → Sıradaki 3 adım bölümündeki **Başlangıçtan Atlas’a yol haritası** üzerinden ilk becerini, ekipmanını ve sıradaki kampanya ödülünü takip et.
-- **Atlas’a ulaştıysan** Karşılaştır → **Ekipman durumu** bölümünden hangi parçanın hangi direnci sağladığını gör. Yeni bir eşyayı kopyalayarak direnç açığını ne kadar kapatacağını, bir Waystone kopyalayarak karakterine göre öncelikli riskleri incele.
-
-## Karakterini güncelle
-
-**Karakterim → Karakter aktar** ekranında kayıtlı bilgilerini ve eksik alanları görebilirsin. Bir `.build` dosyası, Path of Building 2 XML dosyası veya ham paylaşım kodu kullanabilirsin. Değişiklikleri kaydetmeden önce hedef karakteri kontrol et.
-
-![Karakter Aktarım Merkezi’nde beceri, karakter değerleri, pasif ağacı ve ekipman kartları](docs/images/transfer-center.png)
-
-| Oyun ekranı | VESPER’de yapabileceklerin |
+| Yapmak istediğin | Nereden başlarsın? |
 | --- | --- |
-| **G · Beceriler** | Destek yuvalarını incele ve benzer simgeler arasından doğru desteği seç. |
-| **C · Karakter** | Aynı karakterin en fazla altı ekran görüntüsünü tek taslakta birleştir. |
-| **P · Pasif ağacı** | Uyumlu build kayıtlarında eklenen ve çıkarılan seçimleri silah setine göre karşılaştır. |
-| **I · Ekipman** | Eşyaları Ctrl+C ile topla, önerilen yuvaları kontrol et ve mevcut ekipmanla karşılaştır. |
+| Kampanyada sıradaki adımı bulmak | **Oyun → Sıradaki 3 adım** ile görev ve ödülleri incele. |
+| Bir eşyayı karşılaştırmak | Eşya kısayolunu aç. Oyunda eşyanın üzerindeyken **Ctrl+C** kullan. **Tak** yalnızca VESPER profilini değiştirir. |
+| Depoyu saymak | **Envanter → Ctrl+C ile say** ile kayıtları topla. Kaydetmeden önce olası tekrarları incele. Tahmini değere yalnızca fiyatı bulunan kartlar katılır. |
+| Haritayı hatırlamak | **Harita hafızası** bölümünde birbiriyle örtüşen en fazla beş kesiti birleştir. Katmanı ve bölge algılamayı aç. Yeni bölgenin düzeni değişebilir. |
+| Oyun ekranına dönmek | **Alt+V** ile katmanı göster veya gizle. Deponun üzerine denk geliyorsa başlıktan sürükle ya da **Tıklamaları oyuna geçir** seçeneğini aç. |
 
-### İki görüntüde farklı değerler varsa
+## Pasif puanlarını planla
 
-Örnekte can değeri bir görselde **661**, diğerinde **725** olarak okundu. VESPER alanı boş bıraktı. Enerji kalkanı ve mana değerlerini ayrı ayrı kabul edebilirsin.
+**Pasif ağaç → Pasif atlas ve puan rotası** bölümünde bir düğüme tıkla. Sarı çizgi önerilen yolu gösterir. Örnekte Witch başlangıcından hedefe iki puanla ulaşılıyor. Rotayı taslağa ekleyip geri alabilirsin. Oyundaki puanların değişmez.
 
-![İki örnek ekran görüntüsünden okunan değerlerin onay tablosu](docs/images/stat-batch.png)
+![Witch başlangıcından iki puanlık örnek rota](docs/images/passive-route.png)
 
-## Oyun sırasında
+## Karakterini aktar
 
-- **Oyun yardımcısı** bölümünden katmanı başlat. **Alt+V** ile göster veya gizle. **Mini** ile küçült, **Genişlet** ile sekmelere dön.
-- **Hasar** sekmesinde bir tahmini sabitle. Farkı yorumlarken beceri ve koşulların aynı olduğundan emin ol.
-- **Envanter** ekranında yığınları say, tekrarları kontrol et ve listeyi TXT veya CSV olarak dışa aktar.
+![Örnek karakterin aktarım merkezi](docs/images/transfer-center.png)
 
-Kişisel yedeğinde tüm profiller ve notlar bulunur. Arkadaşlarınla yalnızca paylaşmak istediğin dizilimi, ekipmanı veya filtreyi dışa aktar.
+- **G · Beceriler** — Görüntüyü yapıştır. Ekipman bonusları dahil görünen seviyeyi, taşın taban seviyesini ve önerilen destekleri kontrol et.
+- **C · Karakter** — En fazla altı görüntüyü birleştir. Aşağıdaki örnekte iki farklı can değeri okunduğu için alan boş bırakıldı. Yalnızca doğruladığın değerleri kaydet.
+- **Path of Building 2** — Güvendiğin bir paylaşım kodunu veya XML dosyasını aç. Hasar karşılaştırırken aynı beceri parçasını ve aynı düşman koşullarını seç. Eksik girdiler sonucu kısmi bırakabilir.
 
-[Üçüncü taraf lisansları](Lisanslar/) · VESPER bağımsız bir oyuncu aracıdır.
+![Çelişen can değerleri ve doğrulanabilen diğer alanlar](docs/images/stat-batch.png)
 
-## Harita hafızası ve PoB2
+## Kayıtlar ve paylaşım
 
-- Oyun → Harita hafızası bölümünde keşfettiğin haritayı Win+Shift+S ile kes, Ctrl+V ile yapıştır ve kaydet. Otomatik gösterim, günlük takibi ve katman açıkken aynı bölgeye dönünce Özet bölümünde eski görüntü açılır. Yeni harita düzeni farklı olabilir.
-- Karakter aktarımında güvendiğin PoB2 kodunu veya XML dosyasını seçerek dizilimin hasarını yerel motorla hesaplayabilirsin.
-- Eşya karşılaştırması, Waystone uyarıları ve koşu kronometresi güncellendi.
+Kişisel yedek tüm profilleri ve özel notları içerebilir. Arkadaşlarınla paylaşmak için yalnızca seçtiğin dizilimi, ekipmanı veya filtreyi dışa aktar. Piyasa, çevrimiçi eşya görselleri ve güncelleme kontrolü internet bağlantısı kullanır.
+
+VESPER bağımsız bir oyuncu aracıdır. [Üçüncü taraf lisansları](Lisanslar/)
