@@ -1,5 +1,17 @@
 # VESPER sürüm notları
 
+## [VESPER v1.0.2 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.2)
+
+**[VESPER v1.0.2 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.0.2/VESPER-v1.0.2-Windows-x64.exe)**
+
+Yeni kurulum penceresi ilk kurulum ile güncellemeyi ayırt eder. Türkçe veya İngilizce devam edebilir, masaüstü kısayolu oluşturmayı seçebilirsin. VESPER açıksa kapatıp tekrar dene. Oyun açık kalabilir.
+
+Kurucu, yüklenen dosyaların SHA-256 değerlerini kontrol eder. Doğrulama tamamlandığında **VESPER’ı aç** veya **Kapat** seçeneğini kullanabilirsin. Özel pencere başlatılamazsa standart kurulum sihirbazı devreye girer.
+
+İki dosya aynı kurucuyu içerir. Kurucu dijital olarak imzalanmadı.
+
+SHA-256 `E545A8003FD72F9643A57E277C0ED2B5C6046B24ECF90D1BC7698CD744C7D3AF`
+
 ## [VESPER v1.0.1 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v1.0.1)
 
 **[Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.0.1/VESPER-v1.0.1-Windows-x64.exe)**
