@@ -1,5 +1,13 @@
 # VESPER sürüm notları
 
+## [0.2.0-preview.7 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.7)
+
+**Preview 6 ve daha eski sürümlerden geçiş** için VESPER’ı kapatıp bu sayfadaki EXE’yi bir kez elle kur. Önceki sürümlerdeki Güncelle düğmesi GitHub’a bağlanmaz.
+
+Preview 7’den itibaren **Güncelle** düğmesi GitHub’daki Windows sürümlerini ön sürümler dahil kontrol eder. GitHub hesabı veya GitHub CLI gerekmez. Açık taslaklarını kaydet ya da iptal et. Yeni sürüm varsa kurulu ve yeni sürümü inceleyip **İndir ve kurulumu başlat** seçeneğini onayla. Uygulama dosya boyutunu ve SHA-256 değerini doğrular, kurulum sihirbazını açıp kapanır. Son adımda VESPER’ı yeniden açabilirsin.
+
+Windows x64 kurucusu dijital olarak imzalanmadı.
+
 ## [0.2.0-preview.6 · Windows x64](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.6)
 
 Windows kurucusu yerel kullanıcı klasörü yollarından arındırılmış derlemeyi içerir. Önizleme 5 özellikleri korunur. Kurulu uygulamayı kapatıp yeni kurucuyu çalıştır. Uygulamadaki Güncelle düğmesi yalnızca önceden hazırlanmış yerel paketleri denetler.

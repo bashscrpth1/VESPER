@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.6). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.6-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v0.2.0-preview.7). **Assets** bölümünden `VESPER-Setup-0.2.0-preview.7-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -68,3 +68,11 @@ Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Na
 ## Envanteri temizleme
 
 Envanterde tek kayıt, seçili kayıtlar, filtre sonuçları veya bir sekmenin tamamı silinebilir. VESPER silmeden önce kayıt ve adet özetini gösterir. Esc işlemi iptal eder. Oyundaki eşyalar etkilenmez. Tek kayıt için kartın ayrıntısından **Kaydı sil** seçeneğini kullan. **Tüm eşleşmeleri sil** filtreye uyan bütün sayfaları kapsar. **Sekmeyi temizle** için aramayı ve kategori filtresini kaldırıp tek sekme seç.
+
+## Uygulamayı güncelleme
+
+**Preview 6 ve daha eski sürümlerden geçiş** için VESPER’ı kapatıp bu sayfadaki EXE’yi bir kez elle kur. Önceki sürümlerdeki Güncelle düğmesi GitHub’a bağlanmaz.
+
+Preview 7’den itibaren **Güncelle** düğmesi GitHub’daki Windows sürümlerini ön sürümler dahil kontrol eder. GitHub hesabı veya GitHub CLI gerekmez. Açık taslaklarını kaydet ya da iptal et. Yeni sürüm varsa kurulu ve yeni sürümü inceleyip **İndir ve kurulumu başlat** seçeneğini onayla. Uygulama dosya boyutunu ve SHA-256 değerini doğrular, kurulum sihirbazını açıp kapanır. Son adımda VESPER’ı yeniden açabilirsin.
+
+Windows x64 kurucusu dijital olarak imzalanmadı.
