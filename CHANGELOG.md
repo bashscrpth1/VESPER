@@ -1,5 +1,25 @@
 # VESPER sürüm notları
 
+## [VESPER v1.2.1 · Emsal fiyatlar ve destek simgeleri](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.1)
+
+**[VESPER v1.2.1 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.1/VESPER-v1.2.1-Windows-x64.exe)**
+
+### Nadir ekipman için ilan tahmini
+
+1. **Piyasa → Nadir ekipman · benzer ilanlar** bölümünde karakterinin ligine ait PC ilanlarını fiyat notlarıyla yapıştır. Örneğin eşya metninin son satırı `Note: ~price 10 exalted` olabilir. **Fiyatlı ilanları ekle** düğmesini kullan.
+2. İstersen 10 dakikalık toplama seçeneğini aç. Oyun katmanına Ctrl+C ile gelen fiyat notlu ilanlar havuza eklenir. Lig ve platformu oyuncu doğrular.
+3. Ekipman listesinden hedef seç veya oyun katmanında eşyayı tekrar kopyala. Yeterli emsal varsa envanter, ekipman ve yeni katman kartında tahmin görünür.
+
+VESPER canlı ticaret sitesini taramaz. Havuz oturuma özeldir. Aynı sınıf, taban, eşya seviyesi, gereksinimler ve ek özellikler aranır. Tam okunabilen en az iki özellik hedefle aynı türde ve ±%20 içinde olmalıdır. Tekrarlar, hedefin kendisi, bir saatten eski kayıtlar ve uç fiyatlar elenir. Aynı birimde en az beş uygun ilanın medyanı gösterilir. Bu değer gerçekleşmiş satış tutarı değildir.
+
+### G ekranında destek simgeleri
+
+Beceri adlarıyla yuvaları birlikte, mümkünse özgün çözünürlükte yapıştır. Rapid Casting, Unleash, Controlled Destruction, Chaos Mastery ve Brutality aileleri için çevrimdışı öneriler var. Daha fazla aday için Piyasa ekranında PoE2DB simgelerini etkinleştirip G incelemesinde **Destek simgelerini yükle** düğmesini kullan. Görüntü cihazında işlenir. Küçük veya benzer simgeler karışabilir. Kademeyi doğrulayıp seçtiklerini kaydet.
+
+Ön sürüm. Kurucu imzasızdır. Güncellemeden önce özel yedeğini al. İki kurucu dosyası aynı içeriğe sahiptir.
+
+SHA-256 `BFD837B8917E8611C62D02C3D784181DEB62536A4F4AE02D7FED7694D4344CFA`
+
 ## [VESPER v1.2 · Piyasa, harita ve hızlı giriş](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.0)
 
 **[VESPER v1.2 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.0/VESPER-v1.2-Windows-x64.exe)**

@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.0). **Assets** bölümünden `VESPER-v1.2-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.1). **Assets** bölümünden `VESPER-v1.2.1-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -44,6 +44,20 @@ Panelin konumunu ve yazı boyutunu **Oyun paneli görünümü** bölümünden ay
 3. Haritayı açmadan önce Waystone’u kopyala. VESPER tanıdığı element hasarı ve direnç cezalarını kayıtlı savunma değerlerinle karşılaştırır. İlgili dirençlerden en büyük açığı önce gösterir. Uyarı çıkmasa bile taşın tüm özelliklerini oyunda kontrol et.
 
 Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Nadir eşyalara otomatik satış fiyatı verilmez.
+
+## Fiyat ve destek önerileri
+
+### Nadir ekipman için ilan tahmini
+
+1. **Piyasa → Nadir ekipman · benzer ilanlar** bölümünde karakterinin ligine ait PC ilanlarını fiyat notlarıyla yapıştır. Örneğin eşya metninin son satırı `Note: ~price 10 exalted` olabilir. **Fiyatlı ilanları ekle** düğmesini kullan.
+2. İstersen 10 dakikalık toplama seçeneğini aç. Oyun katmanına Ctrl+C ile gelen fiyat notlu ilanlar havuza eklenir. Lig ve platformu oyuncu doğrular.
+3. Ekipman listesinden hedef seç veya oyun katmanında eşyayı tekrar kopyala. Yeterli emsal varsa envanter, ekipman ve yeni katman kartında tahmin görünür.
+
+VESPER canlı ticaret sitesini taramaz. Havuz oturuma özeldir. Aynı sınıf, taban, eşya seviyesi, gereksinimler ve ek özellikler aranır. Tam okunabilen en az iki özellik hedefle aynı türde ve ±%20 içinde olmalıdır. Tekrarlar, hedefin kendisi, bir saatten eski kayıtlar ve uç fiyatlar elenir. Aynı birimde en az beş uygun ilanın medyanı gösterilir. Bu değer gerçekleşmiş satış tutarı değildir.
+
+### G ekranında destek simgeleri
+
+Beceri adlarıyla yuvaları birlikte, mümkünse özgün çözünürlükte yapıştır. Rapid Casting, Unleash, Controlled Destruction, Chaos Mastery ve Brutality aileleri için çevrimdışı öneriler var. Daha fazla aday için Piyasa ekranında PoE2DB simgelerini etkinleştirip G incelemesinde **Destek simgelerini yükle** düğmesini kullan. Görüntü cihazında işlenir. Küçük veya benzer simgeler karışabilir. Kademeyi doğrulayıp seçtiklerini kaydet.
 
 ## Envanter ve oturum
 
