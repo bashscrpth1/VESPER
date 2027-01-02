@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.2). **Assets** bölümünden `VESPER-v1.2.2-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.3). **Assets** bölümünden `VESPER-v1.2.3-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -44,6 +44,15 @@ Panelin konumunu ve yazı boyutunu **Oyun paneli görünümü** bölümünden ay
 3. Haritayı açmadan önce Waystone’u kopyala. VESPER tanıdığı element hasarı ve direnç cezalarını kayıtlı savunma değerlerinle karşılaştırır. İlgili dirençlerden en büyük açığı önce gösterir. Uyarı çıkmasa bile taşın tüm özelliklerini oyunda kontrol et.
 
 Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Nadir eşyalara otomatik satış fiyatı verilmez.
+
+## Oyun yardımcısı ve fiyat kartları
+
+- **Harita** sekmesi kayıtlı keşif yoksa bölge takibi açıkken oturum süresini, ziyaret sayısını ve varsa önceki bölgeyi gösterir.
+- **Rehber** sekmesi kampanya kaydında işaretlenmeyen ödülleri listeler. Bunlar oyunda kontrol etmen gereken hedeflerdir.
+- **Piyasa** sekmesi katmanı açınca seçili lig için kurları yükler. Piyasayı kapattıysan bu ayar korunur. Bağlantı sorunu veya eksik lig bilgisi panelde belirtilir.
+- **Ctrl+C** ile ekipman kopyaladığında kartın başında tahmini piyasa değeri bölümünü görürsün. Uygun nadir eşya ilanlarında en düşük, medyan ve en yüksek tutar gösterilir. Eksikse emsal sayısı veya nedeni belirtilir. Yeni ilan eklediğinde açık kart güncellenir.
+
+Nadir eşya tahmini için **Piyasa → Nadir ekipman** bölümüne aynı ligden en az beş uygun, aynı birimde fiyatlı ilan ekle. Tarayıcıdaki arama sonuçları otomatik aktarılmaz. Desteklenen diğer eşyalarda fiyat sorgusu kategori ve ligle yapılır. Kopyaladığın eşya metni fiyat sağlayıcısına gönderilmez.
 
 ## Piyasada ara
 

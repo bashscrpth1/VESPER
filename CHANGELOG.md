@@ -1,5 +1,22 @@
 # VESPER sürüm notları
 
+## [VESPER v1.2.3 · Oyun yardımcısı ve fiyat kartları](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.3)
+
+**[VESPER v1.2.3 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.3/VESPER-v1.2.3-Windows-x64.exe)**
+
+### Oyun yardımcısı ve fiyat kartları
+
+- **Harita** sekmesi kayıtlı keşif yoksa bölge takibi açıkken oturum süresini, ziyaret sayısını ve varsa önceki bölgeyi gösterir.
+- **Rehber** sekmesi kampanya kaydında işaretlenmeyen ödülleri listeler. Bunlar oyunda kontrol etmen gereken hedeflerdir.
+- **Piyasa** sekmesi katmanı açınca seçili lig için kurları yükler. Piyasayı kapattıysan bu ayar korunur. Bağlantı sorunu veya eksik lig bilgisi panelde belirtilir.
+- **Ctrl+C** ile ekipman kopyaladığında kartın başında tahmini piyasa değeri bölümünü görürsün. Uygun nadir eşya ilanlarında en düşük, medyan ve en yüksek tutar gösterilir. Eksikse emsal sayısı veya nedeni belirtilir. Yeni ilan eklediğinde açık kart güncellenir.
+
+Nadir eşya tahmini için **Piyasa → Nadir ekipman** bölümüne aynı ligden en az beş uygun, aynı birimde fiyatlı ilan ekle. Tarayıcıdaki arama sonuçları otomatik aktarılmaz. Desteklenen diğer eşyalarda fiyat sorgusu kategori ve ligle yapılır. Kopyaladığın eşya metni fiyat sağlayıcısına gönderilmez.
+
+Ön sürüm. Kurucu imzasızdır. Güncellemeden önce özel yedeğini al. İki kurucu dosyasının içeriği aynıdır.
+
+SHA-256 `9D9EA2E01798C96BA48EDA4C2D2E7C4BEB1743BAA1671C9F562337A08A47FE16`
+
 ## [VESPER v1.2.2 · Piyasada ara](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.2)
 
 **[VESPER v1.2.2 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.2/VESPER-v1.2.2-Windows-x64.exe)**
