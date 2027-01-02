@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.3). **Assets** bölümünden `VESPER-v1.2.3-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.4). **Assets** bölümünden `VESPER-v1.2.4-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -57,10 +57,10 @@ Nadir eşya tahmini için **Piyasa → Nadir ekipman** bölümüne aynı ligden 
 ## Piyasada ara
 
 1. Envanterde bir ekipman seç, karakterinin ekipman ayrıntılarını aç veya oyunda Ctrl+C ile ekipman kartını getir. **Piyasada ara** düğmesine bas. Katmandan başlatırsan filtreler VESPER ana penceresinde açılır.
-2. Ligi ve işaretli özellikleri kontrol et. Başlangıç eşiği %80. %70, %90 veya birebir değer seçebilirsin. Örneğin %38 soğuk direnci %80 eşikle en az %31 olarak aranır. İstemediğin özelliklerin işaretini kaldır.
+2. Ligi ve işaretli özellikleri kontrol et. Özellik filtresi varsa başlangıç eşiği %80. %70, %90 veya birebir değer seçebilirsin. Örneğin %38 soğuk direnci %80 eşikle en az %31 olarak aranır. İstemediğin özelliklerin işaretini kaldır.
 3. **PoE 2’de aç** ile varsayılan tarayıcına geç. Başka bir tarayıcıda oturum açtıysan **Bağlantıyı kopyala** ile oraya yapıştır. Giriş gerekirse yalnız resmî sitede yap.
 
-Arama 28 ekipman kategorisini ve 12 özellik türünü destekler. Yalnız desteklenen açık özellikler aranır. Eşyanın adı, tabanı ve nadirliği filtreye eklenmez. Birebir seçimi yalnız işaretli değerleri sabitler. Uygun özellik yoksa kategori araması yapılır.
+Arama 28 ekipman kategorisini ve 12 özellik türünü destekler. Yalnız desteklenen açık özellikler aranır. Birebir seçimi yalnız işaretli değerleri sabitler. Eşsiz eşyalarda ad ve taban katalogla eşleşiyorsa ikisi de İngilizce olarak aramaya eklenir. Örneğin Ruh Mantosu için ekranda **Soul Mantle · Sacrificial Mantle** görünür. Eşleşme yoksa uyarı çıkar ve arama o kategorideki eşsiz eşyalarla sınırlanır. Diğer eşyalarda uygun özellik yoksa kategori araması yapılır.
 
 VESPER oturum çerezi veya şifre almaz. İlan sonuçları tarayıcıda kalır. Otomatik fiyat tahmini için fiyat notlu emsalleri Piyasa ekranına aktarabilirsin.
 
