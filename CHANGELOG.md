@@ -1,5 +1,17 @@
 # VESPER sürüm notları
 
+## [VESPER v1.2.6 · Fiyat kutusu ve ekipman tanıma](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.6)
+
+**[VESPER v1.2.6 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.6/VESPER-v1.2.6-Windows-x64.exe)**
+
+- Ctrl+C kartında fiyat ayrı kutuda görünür. Tutar, kaynak ve ilan sayısı özellik tablosundan ayrılır.
+- Nadir ekipman karşılaştırmasında Türkçe ve İngilizce karışık satırlar, büyü etkileri ve çok satırlı ekler daha iyi tanınır.
+- Türkçe eşsiz eşya tabanları, sadaklar, işlenmemiş taşlar ve lig malzemeleri için fiyat eşleştirmesi genişletildi.
+
+Nadir eşyalarda fiyat için yeterli emsal gerekir. Desteklenmeyen özelliklerde tahmin yapılmaz. Kurucu dijital olarak imzalanmadı. Windows uyarı gösterebilir.
+
+SHA-256 `457AC82857990DEB05F8DE6E83C1F99171748B62E2C9F129E184BA050DE329A0`
+
 ## [VESPER v1.2.5 · Eşsiz eşya fiyatları](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.5)
 
 **[VESPER v1.2.5 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.5/VESPER-v1.2.5-Windows-x64.exe)**

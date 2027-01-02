@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.5). **Assets** bölümünden `VESPER-v1.2.5-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.6). **Assets** bölümünden `VESPER-v1.2.6-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -50,7 +50,7 @@ Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Na
 - **Harita** sekmesi kayıtlı keşif yoksa bölge takibi açıkken oturum süresini, ziyaret sayısını ve varsa önceki bölgeyi gösterir.
 - **Rehber** sekmesi kampanya kaydında işaretlenmeyen ödülleri listeler. Bunlar oyunda kontrol etmen gereken hedeflerdir.
 - **Piyasa** sekmesi katmanı açınca seçili lig için kurları yükler. Piyasayı kapattıysan bu ayar korunur. Bağlantı sorunu veya eksik lig bilgisi panelde belirtilir.
-- **Ctrl+C** ile ekipman kopyaladığında kartın başında tahmini piyasa değeri bölümünü görürsün. Uygun nadir eşya ilanlarında en düşük, medyan ve en yüksek tutar gösterilir. Eksikse emsal sayısı veya nedeni belirtilir. Yeni ilan eklediğinde açık kart güncellenir.
+- **Ctrl+C** ile ekipman kopyaladığında kartın üstünde ayrı bir fiyat kutusu görürsün. Tutar altın renkte, kaynak ve varsa ilan sayısı altta görünür. Uygun nadir eşya ilanlarında en düşük, medyan ve en yüksek tutar gösterilir. Eksikse emsal sayısı veya nedeni belirtilir. Yeni ilan eklediğinde açık kart güncellenir.
 
 Nadir eşya tahmini için **Piyasa → Nadir ekipman** bölümüne aynı ligden en az beş uygun, aynı birimde fiyatlı ilan ekle. Tarayıcıdaki arama sonuçları otomatik aktarılmaz. Desteklenen diğer eşyalarda fiyat sorgusu kategori ve ligle yapılır. Kopyaladığın eşya metni fiyat sağlayıcısına gönderilmez.
 
@@ -78,7 +78,7 @@ Aynı ligden fiyat notlu ilanlar eklediğinde aynı ad, taban ve bozulma durumun
 2. İstersen 10 dakikalık toplama seçeneğini aç. Oyun katmanına Ctrl+C ile gelen fiyat notlu ilanlar havuza eklenir. Lig ve platformu oyuncu doğrular.
 3. Ekipman listesinden hedef seç veya oyun katmanında eşyayı tekrar kopyala. Yeterli emsal varsa envanter, ekipman ve yeni katman kartında tahmin görünür.
 
-VESPER canlı ticaret sitesini taramaz. Havuz oturuma özeldir. Nadir ekipman için aynı sınıf, taban, eşya seviyesi, gereksinimler ve ek özellikler aranır. Tam okunabilen en az iki özellik hedefle aynı türde ve ±%20 içinde olmalıdır. Tekrarlar, hedefin kendisi, bir saatten eski kayıtlar ve uç fiyatlar elenir. Aynı birimde en az beş uygun ilanın medyanı gösterilir. Bu değer gerçekleşmiş satış tutarı değildir.
+VESPER canlı ticaret sitesini taramaz. Havuz oturuma özeldir. Nadir ekipman için aynı sınıf, taban, eşya seviyesi, gereksinimler ve ek özellikler aranır. En az iki özellik gerekir. Sayısal özellikler ±%20 içinde olmalıdır. Bazı ek özellikler yalnız birebir aynı metinle eşleşir. Desteklenmeyen satırlar veya yetersiz emsal nedeniyle fiyat hesaplanamayabilir. Tekrarlar, hedefin kendisi, bir saatten eski kayıtlar ve uç fiyatlar elenir. Aynı birimde en az beş uygun ilanın medyanı gösterilir. Bu değer gerçekleşmiş satış tutarı değildir.
 
 ### G ekranında destek simgeleri
 
