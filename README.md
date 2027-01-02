@@ -1,16 +1,20 @@
 <p align="center"><img src="docs/images/vesper.png" width="84" height="84" alt="VESPER"></p>
-<h1 align="center">VESPER v1.1</h1>
+<h1 align="center">VESPER v1.2</h1>
 <p align="center">Path of Exile 2 için Türkçe ve İngilizce Windows yardımcısı</p>
 
-**[VESPER v1.1 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.1.0/VESPER-v1.1-Windows-x64.exe)** · [Sürüm notları](CHANGELOG.md) · [Kullanım rehberi](KULLANIM.md) · [Tüm sürümler](https://github.com/bashscrpth1/VESPER/releases)
+**[VESPER v1.2 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.0/VESPER-v1.2-Windows-x64.exe)** · [Sürüm notları](CHANGELOG.md) · [Kullanım rehberi](KULLANIM.md) · [Tüm sürümler](https://github.com/bashscrpth1/VESPER/releases)
 
 Bir eşyayı takmadan önce karakterinde neyi değiştireceğini gör. Pasif puanlarını harcamadan farklı yolları dene. Daha önce keşfettiğin bölgeye döndüğünde kendi harita kaydını oyun üstü panelde aç.
+
+## v1.2 ile gelenler
+
+Piyasa ekranında lig seçtiğinde desteklenen depo kalemlerinin fiyatları yüklenir. **Alt+V** ile oyun içinde haritayı büyütebilir, bölge rehberine ve kurlara bakabilirsin. Farm, üretim ve alışveriş formlarında kayıtlı bilgileri listeden seçebilirsin.
 
 ## İlk kurulum
 
 ![VESPER kurulum penceresi](docs/images/setup.png)
 
-1. [Windows kurucusunu indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.1.0/VESPER-v1.1-Windows-x64.exe). Kurucu dijital olarak imzalanmadı. Windows uyarı gösterebilir. Dosyanın SHA-256 değerini [sürüm sayfasından](https://github.com/bashscrpth1/VESPER/releases/tag/v1.1.0) kontrol edebilirsin.
+1. [Windows kurucusunu indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.0/VESPER-v1.2-Windows-x64.exe). Kurucu dijital olarak imzalanmadı. Windows uyarı gösterebilir. Dosyanın SHA-256 değerini [sürüm sayfasından](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.0) kontrol edebilirsin.
 2. VESPER açıksa kapat ve kurulum adımlarını izle. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 3. **Yeni karakter** ile profil oluştur veya **Karakter aktar** üzerinden bir dizilim seç. Profilin bu bilgisayarda saklanır.
 

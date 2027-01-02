@@ -1,5 +1,20 @@
 # VESPER sürüm notları
 
+## [VESPER v1.2 · Piyasa, harita ve hızlı giriş](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.0)
+
+**[VESPER v1.2 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.0/VESPER-v1.2-Windows-x64.exe)**
+
+- Farm, alışveriş ve üretim ekranlarında kayıtlı değerleri seçebilir, savunma ve Ruh senaryolarına güncel profil toplamlarını aktarabilirsin.
+- Piyasa ekranında lig seç. Desteklenen depo kalemleri için fiyatlar otomatik yüklenir. Nadir eşyalara otomatik satış fiyatı verilmez.
+- Envanterde taş adetlerini düzenle. Ctrl+Z ile geri al, Ctrl+Shift+Z ile yinele. Son tamamlanan depo oturumunu farm kaydı olarak önizle.
+- Alt+V ile Harita, Rehber ve Piyasa sekmelerine ulaş. Kayıtlı haritayı ekranın ortasında büyütüp tekrar kapatabilirsin.
+- Ekipmanını yuvalara göre incele. Pasif hedefini arayıp rotayı uygulamadan önce gör. Karakter görüntüsünden okunan değerleri topluca seçmeden önce kontrol et.
+- Pencere boyutu hatırlanır. Yedekleme, geri yükleme ve arkadaş paylaşımına ayrı düğmelerle ulaşabilirsin.
+
+Bu bir ön sürümdür. Kurucu imzasızdır. Güncellemeden önce özel yedeğini al. İki kurulum dosyasının içeriği aynıdır. Eski ad uygulama içi güncelleme uyumluluğu için korunuyor.
+
+SHA-256 `386B3C2969E4AC213F2FB3C32001D8CDE95785043911159704F3252B3833E521`
+
 ## [VESPER v1.1 · Envanter ve Ekonomi](https://github.com/bashscrpth1/VESPER/releases/tag/v1.1.0)
 
 **[VESPER v1.1 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.1.0/VESPER-v1.1-Windows-x64.exe)**

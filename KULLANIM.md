@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.1.0). **Assets** bölümünden `VESPER-v1.1-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.0). **Assets** bölümünden `VESPER-v1.2-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -33,7 +33,7 @@ Elle girdiğin toplamlar ekipman bonuslarını zaten içeriyorsa bonusları yeni
 
 1. Oyunu pencereli veya kenarlıksız pencere moduna al. VESPER ile oyunu aynı ekranda tut ve VESPER’i simge durumuna küçültme.
 2. **Oyun yardımcısı → Katmanı başlat** ile paneli aç. Varsayılan `Alt+V` kısayolu paneli gizler ve gösterir. **Mini** ve **Genişlet** ile görünümü değiştir.
-3. **Hasar → Referansı sabitle** ile mevcut tahmini sakla. Ekipman değişikliğinden sonra aynı beceri ve koşullar seçiliyken sayısal ve yüzdesel farkı kontrol et. Yeni bir karşılaştırmaya başlamadan önce referansı kaldır.
+3. **Harita → Büyüt** ile eski keşfi ortada aç. **Kapat** ile panele dön. **Rehber** bölümünde bölge bilgisine, **Piyasa** bölümünde yüklenmiş güncel kurlara bak.
 
 Panelin konumunu ve yazı boyutunu **Oyun paneli görünümü** bölümünden ayarlayıp **Kaydet ve uygula** ile etkinleştirebilirsin.
 
@@ -46,6 +46,9 @@ Panelin konumunu ve yazı boyutunu **Oyun paneli görünümü** bölümünden ay
 Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Nadir eşyalara otomatik satış fiyatı verilmez.
 
 ## Envanter ve oturum
+
+- **Piyasa** bölümünde ligini seç. Türkçe veya İngilizce adla ara. Desteklenen türlerin fiyatları depo kartlarına yansır.
+- **Ctrl+Z** ve **Ctrl+Shift+Z** ile envanter değişikliklerini geri alabilir veya yineleyebilirsin. Depo geçmişindeki son tamamlanmış oturumu Farm ekranında inceleyip aktarabilirsin. Fiyatlı artışlar satılmamış olarak eklenir.
 
 - **Envanter** bölümünde yığınları say, olası tekrarları kontrol et ve gerekirse sonuçları TXT veya CSV olarak dışa aktar. Piyasa toplamı yalnızca fiyatı bilinen kalemleri kapsar.
 - Bölge takibi için **Oyun yardımcısı** bölümünden oyunun `Client.txt` günlüğünü seç. **Süreleri yenile** ile son beş ziyareti ve oturum süresini gör. Süreye beklemeler dahildir. Aynı bölgeyi yeniden ziyaret etmek bir haritayı tamamladığın anlamına gelmez.
@@ -61,7 +64,7 @@ Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Na
 
 ## Harita hafızası ve PoB2
 
-- Oyun → Harita hafızası bölümünde keşfettiğin haritayı Win+Shift+S ile kes, Ctrl+V ile yapıştır ve kaydet. Otomatik gösterim, günlük takibi ve katman açıkken aynı bölgeye dönünce Özet bölümünde eski görüntü açılır. Yeni harita düzeni farklı olabilir.
+- Oyun → Harita hafızası bölümünde keşfettiğin haritayı Win+Shift+S ile kes, Ctrl+V ile yapıştır ve kaydet. Otomatik gösterim, günlük takibi ve katman açıkken aynı bölgeye dönünce Harita bölümünde eski görüntü açılır. Yeni harita düzeni farklı olabilir.
 - Karakter aktarımında güvendiğin PoB2 kodunu veya XML dosyasını seçerek dizilimin hasarını yerel motorla hesaplayabilirsin.
 - Eşya karşılaştırması, Waystone uyarıları ve koşu kronometresi güncellendi.
 
