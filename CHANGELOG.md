@@ -1,5 +1,17 @@
 # VESPER sürüm notları
 
+## [VESPER v1.2.7 · İlan fiyatı ve eşya gereksinimleri](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.7)
+
+**[VESPER v1.2.7 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.7/VESPER-v1.2.7-Windows-x64.exe)**
+
+- Karşılanmayan gereksinimlerdeki `(unmet)` işaretleri ve Türkçe çeviklik kısaltması `Çvk` tanınır.
+- Ctrl+C kartında desteklenen fiyat notları **İlan fiyatı** olarak gösterilir. Piyasa tahmini için emsaller ayrıca değerlendirilir.
+- Fiyat kutusundaki uyarılar başlığın altında gösterilir.
+
+Kurucu dijital olarak imzalanmadı. Windows uyarı gösterebilir.
+
+SHA-256 `92B5487CA4F1422266D0257AF715C88F756A444028BA11C03DBE4256F4929118`
+
 ## [VESPER v1.2.6 · Fiyat kutusu ve ekipman tanıma](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.6)
 
 **[VESPER v1.2.6 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.6/VESPER-v1.2.6-Windows-x64.exe)**

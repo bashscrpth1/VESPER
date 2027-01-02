@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.6). **Assets** bölümünden `VESPER-v1.2.6-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.7). **Assets** bölümünden `VESPER-v1.2.7-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -71,6 +71,10 @@ VESPER oturum çerezi veya şifre almaz. İlan sonuçları tarayıcıda kalır. 
 Piyasa açıkken Ctrl+C kartında ve envanterde poe.ninja verisi kullanılır. Örneğin Soul Mantle için Sacrificial Mantle ile Runemastered Sacrificial Mantle ayrı değerlendirilir. Gösterilen tutar bir piyasa tahminidir. Özellik değerlerine, yuvalara ve rünlere özel fiyat verilmez.
 
 Aynı ligden fiyat notlu ilanlar eklediğinde aynı ad, taban ve bozulma durumuna sahip en az beş güncel emsal tek bir para biriminde kalırsa ilan medyanı öncelik kazanır. Yetersizse mevcut poe.ninja fiyatına dönülür.
+
+### Satıcının istediği tutar
+
+Kopyalanan metnin sonundaki desteklenen `~b/o` veya `~price` notu **İlan fiyatı** olarak gösterilir. Bu tutar satıcının isteğidir. Nadir ekipmanda beş uygun emsal yoksa satıcının tutarı piyasa tahmini yerine kullanılmaz. Kopyalama tek başına ilan havuzuna kayıt eklemez. Otomatik toplama için aşağıdaki seçeneği açabilirsin.
 
 ### Nadir ve eşsiz ekipman için ilan tahmini
 
