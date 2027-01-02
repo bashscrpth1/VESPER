@@ -1,5 +1,16 @@
 # VESPER sürüm notları
 
+## [VESPER v1.2.5 · Eşsiz eşya fiyatları](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.5)
+
+**[VESPER v1.2.5 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.5/VESPER-v1.2.5-Windows-x64.exe)**
+
+- Eşsiz eşyalarda aynı adı taşıyan farklı tabanlar artık birbirinin fiyatını engellemez. Ctrl+C kartı fiyat kaynağını ve varsa ilan sayısını gösterir.
+- Piyasa bölümüne aynı ligden fiyat notlu ilanlar ekleyebilirsin. Aynı birimde en az beş uygun eşsiz ilan varsa medyan değer kullanılır. Tarayıcıdan otomatik ilan çekilmez.
+
+Fiyatlar tahminidir. Kurucu dijital olarak imzalanmadı. Windows uyarı gösterebilir.
+
+SHA-256 `1249D59B9F30349C2CAC67FDCB813F792B45260749EB66E492F0851DBF7698F7`
+
 ## [VESPER v1.2.4 · Eşsiz eşya araması ve fiyatlar](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.4)
 
 **[VESPER v1.2.4 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.4/VESPER-v1.2.4-Windows-x64.exe)**

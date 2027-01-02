@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.4). **Assets** bölümünden `VESPER-v1.2.4-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.5). **Assets** bölümünden `VESPER-v1.2.5-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -66,13 +66,19 @@ VESPER oturum çerezi veya şifre almaz. İlan sonuçları tarayıcıda kalır. 
 
 ## Fiyat ve destek önerileri
 
-### Nadir ekipman için ilan tahmini
+### Eşsiz eşyalar için fiyat kaynağı
 
-1. **Piyasa → Nadir ekipman · benzer ilanlar** bölümünde karakterinin ligine ait PC ilanlarını fiyat notlarıyla yapıştır. Örneğin eşya metninin son satırı `Note: ~price 10 exalted` olabilir. **Fiyatlı ilanları ekle** düğmesini kullan.
+Piyasa açıkken Ctrl+C kartında ve envanterde poe.ninja verisi kullanılır. Örneğin Soul Mantle için Sacrificial Mantle ile Runemastered Sacrificial Mantle ayrı değerlendirilir. Gösterilen tutar bir piyasa tahminidir. Özellik değerlerine, yuvalara ve rünlere özel fiyat verilmez.
+
+Aynı ligden fiyat notlu ilanlar eklediğinde aynı ad, taban ve bozulma durumuna sahip en az beş güncel emsal tek bir para biriminde kalırsa ilan medyanı öncelik kazanır. Yetersizse mevcut poe.ninja fiyatına dönülür.
+
+### Nadir ve eşsiz ekipman için ilan tahmini
+
+1. **Piyasa → Nadir ekipman ve eşsizler · benzer ilanlar** bölümünde karakterinin ligine ait PC ilanlarını fiyat notlarıyla yapıştır. Örneğin eşya metninin son satırı `Note: ~price 10 exalted` olabilir. **Fiyatlı ilanları ekle** düğmesini kullan.
 2. İstersen 10 dakikalık toplama seçeneğini aç. Oyun katmanına Ctrl+C ile gelen fiyat notlu ilanlar havuza eklenir. Lig ve platformu oyuncu doğrular.
 3. Ekipman listesinden hedef seç veya oyun katmanında eşyayı tekrar kopyala. Yeterli emsal varsa envanter, ekipman ve yeni katman kartında tahmin görünür.
 
-VESPER canlı ticaret sitesini taramaz. Havuz oturuma özeldir. Aynı sınıf, taban, eşya seviyesi, gereksinimler ve ek özellikler aranır. Tam okunabilen en az iki özellik hedefle aynı türde ve ±%20 içinde olmalıdır. Tekrarlar, hedefin kendisi, bir saatten eski kayıtlar ve uç fiyatlar elenir. Aynı birimde en az beş uygun ilanın medyanı gösterilir. Bu değer gerçekleşmiş satış tutarı değildir.
+VESPER canlı ticaret sitesini taramaz. Havuz oturuma özeldir. Nadir ekipman için aynı sınıf, taban, eşya seviyesi, gereksinimler ve ek özellikler aranır. Tam okunabilen en az iki özellik hedefle aynı türde ve ±%20 içinde olmalıdır. Tekrarlar, hedefin kendisi, bir saatten eski kayıtlar ve uç fiyatlar elenir. Aynı birimde en az beş uygun ilanın medyanı gösterilir. Bu değer gerçekleşmiş satış tutarı değildir.
 
 ### G ekranında destek simgeleri
 
