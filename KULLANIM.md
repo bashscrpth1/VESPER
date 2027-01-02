@@ -2,7 +2,7 @@
 
 ## Windows’a kurulum
 
-1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.1). **Assets** bölümünden `VESPER-v1.2.1-Windows-x64.exe` dosyasını indir.
+1. [Windows x64 sürümünü aç](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.2). **Assets** bölümünden `VESPER-v1.2.2-Windows-x64.exe` dosyasını indir.
 2. VESPER açıksa kapat. Yükleyiciyi çalıştır ve Türkçe kurulum adımlarını izle. Bu ön sürüm dijital olarak imzalanmadı.
 3. Başlat menüsünden veya masaüstünden **VESPER**’i aç. Arayüz için [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir.
 
@@ -44,6 +44,16 @@ Panelin konumunu ve yazı boyutunu **Oyun paneli görünümü** bölümünden ay
 3. Haritayı açmadan önce Waystone’u kopyala. VESPER tanıdığı element hasarı ve direnç cezalarını kayıtlı savunma değerlerinle karşılaştırır. İlgili dirençlerden en büyük açığı önce gösterir. Uyarı çıkmasa bile taşın tüm özelliklerini oyunda kontrol et.
 
 Piyasa eşleşmesi bulunamadığında eşya fiyatı bilinmiyor olarak kalır. Nadir eşyalara otomatik satış fiyatı verilmez.
+
+## Piyasada ara
+
+1. Envanterde bir ekipman seç, karakterinin ekipman ayrıntılarını aç veya oyunda Ctrl+C ile ekipman kartını getir. **Piyasada ara** düğmesine bas. Katmandan başlatırsan filtreler VESPER ana penceresinde açılır.
+2. Ligi ve işaretli özellikleri kontrol et. Başlangıç eşiği %80. %70, %90 veya birebir değer seçebilirsin. Örneğin %38 soğuk direnci %80 eşikle en az %31 olarak aranır. İstemediğin özelliklerin işaretini kaldır.
+3. **PoE 2’de aç** ile varsayılan tarayıcına geç. Başka bir tarayıcıda oturum açtıysan **Bağlantıyı kopyala** ile oraya yapıştır. Giriş gerekirse yalnız resmî sitede yap.
+
+Arama 28 ekipman kategorisini ve 12 özellik türünü destekler. Yalnız desteklenen açık özellikler aranır. Eşyanın adı, tabanı ve nadirliği filtreye eklenmez. Birebir seçimi yalnız işaretli değerleri sabitler. Uygun özellik yoksa kategori araması yapılır.
+
+VESPER oturum çerezi veya şifre almaz. İlan sonuçları tarayıcıda kalır. Otomatik fiyat tahmini için fiyat notlu emsalleri Piyasa ekranına aktarabilirsin.
 
 ## Fiyat ve destek önerileri
 

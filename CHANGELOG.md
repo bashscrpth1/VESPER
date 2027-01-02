@@ -1,5 +1,23 @@
 # VESPER sürüm notları
 
+## [VESPER v1.2.2 · Piyasada ara](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.2)
+
+**[VESPER v1.2.2 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.2/VESPER-v1.2.2-Windows-x64.exe)**
+
+### Piyasada ara
+
+1. Envanterde bir ekipman seç, karakterinin ekipman ayrıntılarını aç veya oyunda Ctrl+C ile ekipman kartını getir. **Piyasada ara** düğmesine bas. Katmandan başlatırsan filtreler VESPER ana penceresinde açılır.
+2. Ligi ve işaretli özellikleri kontrol et. Başlangıç eşiği %80. %70, %90 veya birebir değer seçebilirsin. Örneğin %38 soğuk direnci %80 eşikle en az %31 olarak aranır. İstemediğin özelliklerin işaretini kaldır.
+3. **PoE 2’de aç** ile varsayılan tarayıcına geç. Başka bir tarayıcıda oturum açtıysan **Bağlantıyı kopyala** ile oraya yapıştır. Giriş gerekirse yalnız resmî sitede yap.
+
+Arama 28 ekipman kategorisini ve 12 özellik türünü destekler. Yalnız desteklenen açık özellikler aranır. Eşyanın adı, tabanı ve nadirliği filtreye eklenmez. Birebir seçimi yalnız işaretli değerleri sabitler. Uygun özellik yoksa kategori araması yapılır.
+
+VESPER oturum çerezi veya şifre almaz. İlan sonuçları tarayıcıda kalır. Otomatik fiyat tahmini için fiyat notlu emsalleri Piyasa ekranına aktarabilirsin.
+
+Ön sürüm. Kurucu imzasızdır. Güncellemeden önce özel yedeğini al. İki kurucu dosyasının içeriği aynıdır.
+
+SHA-256 `F00E4041C82A713F01A93FAC64E0FC48CB4AC8320490CB0B8CD07BB1FF43647B`
+
 ## [VESPER v1.2.1 · Emsal fiyatlar ve destek simgeleri](https://github.com/bashscrpth1/VESPER/releases/tag/v1.2.1)
 
 **[VESPER v1.2.1 · Windows x64 için indir](https://github.com/bashscrpth1/VESPER/releases/download/v1.2.1/VESPER-v1.2.1-Windows-x64.exe)**
